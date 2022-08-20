@@ -1,1 +1,1 @@
-Welcome to the Kanbans-FE wiki!
+![image](https://user-images.githubusercontent.com/85723134/185733131-1ca08fee-1b0d-4010-91c6-6daa0e252e5a.png)
