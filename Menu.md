@@ -20,4 +20,4 @@ Private일 경우에는 카드에 초대받은 맴버만 카드를 볼 수 있�
 오너가 아닐 경우에는 방나가기 버튼이 따로 보여집니다. 
 검색부분은 프론트에서 filter을 사용하여 글을 입력할때마다 보이게 구성해 놓았습니다. 
 
-![image](https://user-images.githubusercontent.com/85723134/186339731-84510196-d3fb-4bbe-ab05-d3d4bccacedf.png)
+![image](https://user-images.githubusercontent.com/85723134/186340271-1ff8ea33-9f32-4c51-a200-83ee7b1eb241.png)
