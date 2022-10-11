@@ -21,13 +21,27 @@ Front-end/Design/PM |Back-end|Back-end|
 
 
 
-## 사용한 기술
-#### frontEnd -<img src="https://img.shields.io/badge/React-339933?style=flat-square&logo=React&logoColor=white"/></a><img src="https://img.shields.io/badge/-Redux Toolkit-764ABC?style=flat&logo=Redux">
+### 📕 Language
+- JavaScript
+
+### 🖥️ Stack
+- Node.js
+- `Library` React, Redux-Toolkit (FrontEnd)
+- `Framework` Express
+- `Database` MySQL, Redis
+- `ORM` Sequelize
+- `Infra` AWS EC2, S3, RDS, CloudFront
+<br />
 
 ## 아키텍쳐
 
 ![cocori아키텍쳐](https://user-images.githubusercontent.com/85723134/185744565-8ac0d4f5-dfa6-48d8-9bb1-7ea9176252ef.jpg)
 
-## 협업
+
+
+### 📒 Communication
+- Notion
+- Gather Town
+- Figma
 
 ![image](https://user-images.githubusercontent.com/85723134/185864144-a96aab63-d602-4bdc-8cb3-f80f58dbb523.png)
